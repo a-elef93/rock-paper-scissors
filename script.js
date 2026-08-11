@@ -1,12 +1,20 @@
-// console.log("Hello World");
 let humanScore = 0;
 let computerScore = 0;
 
 function getComputerChoice(){
+    let cpuChoice = "";
     const rand = Math.floor(Math.random()*3);
-    return rand;
+    if(rand ===0){
+        cpuChoice = "rock";
+    }
+    else if(rand === 1){
+        cpuChoice = "paper";
+    }
+    else{
+        cpuChoice = "scissors";
+    }
+    return cpuChoice;
 }
-// console.log(getComputerChoice());
 
 function getHumanChoice(){
     const choice = prompt("Choose Rock, Paper, or Scissors:");
@@ -15,8 +23,9 @@ function getHumanChoice(){
 
 function playRound(humanChoice, computerChoice){
     humanChoice = humanChoice.toLowerCase();
+    computerChoice = getComputerChoice();
     console.log(humanChoice);
+    console.log(computerChoice);
 }
 
-// console.log(getHumanChoice());
 playRound(getHumanChoice(),getComputerChoice);
