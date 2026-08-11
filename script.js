@@ -24,8 +24,8 @@ function getHumanChoice(){
 function playRound(humanChoice, computerChoice){
     humanChoice = humanChoice.toLowerCase();
     computerChoice = getComputerChoice();
-    console.log(humanChoice);
-    console.log(computerChoice);
+    console.log(`You pick : ${humanChoice}`);
+    console.log(`Computer picks: ${computerChoice}`);
     if(humanChoice === "rock"){
         if(computerChoice === "rock"){
             console.log("It's a tie! Rock vs Rock");
@@ -82,6 +82,15 @@ function playGame(){
         const computerSelection = getComputerChoice();
         playRound(humanSelection, computerSelection);
         console.log(`${4-i} rounds remaining!`);
+    }
+    if(humanScore>computerScore){
+        console.log("Game over! You are the Winner!");
+    }
+    else if(computerScore>humanScore){
+        console.log("Game over! You lose!");
+    }
+    else{
+        console.log("Game over! Its'a Tie!");
     }
 }
 
