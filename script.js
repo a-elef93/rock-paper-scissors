@@ -6,10 +6,17 @@ function getComputerChoice(){
     const rand = Math.floor(Math.random()*3);
     return rand;
 }
-console.log(getComputerChoice());
+// console.log(getComputerChoice());
 
 function getHumanChoice(){
-    const choice = parseInt(prompt("Choose one option:\n 0 = Rock  1 = Paper  2 = Scissors"));
+    const choice = prompt("Choose Rock, Paper, or Scissors:");
     return choice;
 }
-console.log(getHumanChoice());
+
+function playRound(humanChoice, computerChoice){
+    humanChoice = humanChoice.toLowerCase();
+    console.log(humanChoice);
+}
+
+// console.log(getHumanChoice());
+playRound(getHumanChoice(),getComputerChoice);
