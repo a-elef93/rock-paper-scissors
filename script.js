@@ -26,6 +26,17 @@ function playRound(humanChoice, computerChoice){
     computerChoice = getComputerChoice();
     console.log(humanChoice);
     console.log(computerChoice);
+    if(humanChoice === "rock"){
+        if(computerChoice === "rock"){
+            console.log("It's a tie! Rock vs Rock");
+        }
+        else if(computerChoice === "paper"){
+            console.log("You lose! Paper beats Rock.");
+        }
+        else{
+            console.log("You win! Rock beats Scissors");
+        }
+    }
 }
 
 playRound(getHumanChoice(),getComputerChoice);
