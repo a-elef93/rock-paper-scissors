@@ -34,18 +34,29 @@ function playRound(humanChoice, computerChoice){
             console.log("You lose! Paper beats Rock.");
         }
         else{
-            console.log("You win! Rock beats Scissors");
+            console.log("You win! Rock beats Scissors.");
         }
     }
     else if(humanChoice === "paper"){
         if(computerChoice === "rock"){
-            console.log("You win! Paper wins Rock");
+            console.log("You win! Paper wins Rock.");
         }
         else if(computerChoice === "paper"){
-            console.log("It's a tie! Paper vs Paper");
+            console.log("It's a tie! Paper vs Paper.");
         }
         else{
-            console.log("You lose! Scissors wins Paper");
+            console.log("You lose! Scissors wins Paper.");
+        }
+    }
+    else{
+        if(computerChoice === "rock"){
+            console.log("You lose! Rock beats Scissors.");
+        }
+        else if(computerChoice === "paper"){
+            console.log("You win! Scissors wins Paper.");
+        }
+        else{
+            console.log("It's a tie! Scissors vs Scissors");
         }
     }
 }
