@@ -1,6 +1,7 @@
 let humanScore = 0;
 let computerScore = 0;
 
+//RANDOM CHOICE BY THE COMPUTER
 function getComputerChoice(){
     let cpuChoice = "";
     const rand = Math.floor(Math.random()*3);
@@ -16,11 +17,13 @@ function getComputerChoice(){
     return cpuChoice;
 }
 
+//CHOICE OF THE PLAYER VIA PROMPT
 function getHumanChoice(){
     const choice = prompt("Choose Rock, Paper, or Scissors:");
     return choice;
 }
 
+//THE GAME LOGIC OF EVERY ROUND
 function playRound(humanChoice, computerChoice){
     humanChoice = humanChoice.toLowerCase();
     computerChoice = getComputerChoice();
@@ -76,6 +79,8 @@ function playRound(humanChoice, computerChoice){
     }
 }
 
+
+//THE ENTIRE GAME IN 5 ROUNDS
 function playGame(){
     for(let i=0; i <5; i++){
         const humanSelection = getHumanChoice();
