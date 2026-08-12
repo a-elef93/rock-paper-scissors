@@ -68,6 +68,7 @@ function playRound(humanChoice, computerChoice){
         }
     }
     updateScore();
+    checkWinner();
 }
 
 function updateScore() {
@@ -75,12 +76,12 @@ function updateScore() {
     cpu.textContent = `COMPUTER : ${computerScore}`;
 }
 
-function playGame(){
+function checkWinner(){
     if(humanScore===5){
-        alert("You Win!");
+        result.textContent = "You win!!!";
     }
     else if(computerScore===5){
-       alert("Computer wins!");
+       result.textContent = "Computer wins!!!";
     }
 }
  
@@ -102,13 +103,20 @@ btn3.addEventListener("click", () =>{
 
 const container = document.querySelector("#container");
 const div = document.createElement("div");
+
 const h2 = document.createElement("h2");
 h2.textContent="SCORE";
 h2.style.color = "Blue";   
+
 const player = document.createElement("h4");
+
 const cpu = document.createElement("h4");
 player.textContent =`PLAYER : ${humanScore}` ;
 cpu.textContent = `COMPUTER : ${computerScore}`;
+
+const result = document.createElement("h2");
+
+div.appendChild(result);
 div.appendChild(h2);
 div.appendChild(player);
 div.appendChild(cpu);
