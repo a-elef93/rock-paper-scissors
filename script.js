@@ -91,3 +91,17 @@ const btn3 = document.querySelector("#scissors");
 btn3.addEventListener("click", () =>{
     playRound("scissors", getComputerChoice());
 });
+
+const container = document.querySelector("#container");
+const div = document.createElement("div");
+const h2 = document.createElement("h2");
+h2.textContent="SCORE";
+h2.style.color = "Blue";   
+const player = document.createElement("h4");
+const cpu = document.createElement("h4");
+player.textContent =`PLAYER : ${humanScore}` ;
+cpu.textContent = `COMPUTER : ${computerScore}`;
+div.appendChild(h2);
+div.appendChild(player);
+div.appendChild(cpu);
+container.appendChild(div);
