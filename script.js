@@ -67,13 +67,21 @@ function playRound(humanChoice, computerChoice){
             console.log(`Current score is: You: ${humanScore} - Computer: ${computerScore}`);
         }
     }
+    updateScore();
+}
+
+function updateScore() {
+    player.textContent = `PLAYER : ${humanScore}`;
+    cpu.textContent = `COMPUTER : ${computerScore}`;
 }
 
 function playGame(){
-
-    const humanSelection = getHumanChoice();
-    const computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
+    if(humanScore===5){
+        alert("You Win!");
+    }
+    else if(computerScore===5){
+       alert("Computer wins!");
+    }
 }
  
 
