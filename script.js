@@ -17,6 +17,9 @@ function getComputerChoice(){
 }
 
 function playRound(humanChoice, computerChoice){
+     if (humanScore === 5 || computerScore === 5) {
+        return;
+    }
     console.log(`You pick : ${humanChoice}`);
     console.log(`Computer picks: ${computerChoice}`);
     if(humanChoice === "rock"){
