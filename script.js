@@ -110,9 +110,8 @@ const result = document.createElement("h2");
 const moves = document.createElement("h3");
 moves.style.whiteSpace = "pre-line";
 const round = document.createElement("h4");
-
-div.appendChild(round);
 div.appendChild(moves);
+div.appendChild(round);
 div.appendChild(result);
 div.appendChild(h2);
 div.appendChild(player);
